@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     
+     <nav>
+        <div class="left">
+          <a href="https://themewagon.github.io/Romyk/index.html">  <img src="logo (1).png" alt="" width="100%"> </a>
+        </div>
+        <div class="center">
+            <ul>
+                <li><a href="#two">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="icecrems.html">Icecream</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contect.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="right">
+            <label for="">login</label>
+        </div>
+    </nav>
+
+
+
+        <div class="block">
+
+      <div class="one">
+        <h1>Contact Us</h1>
+
+        <div class="mj">
+            <input type="text" id="name" placeholder="NAME">
+        </div>
+
+        <div class="mj">
+            <input type="text" id="email" placeholder="EMAIL" >
+        </div>
+
+        <div class="mj">
+            <input type="text" id="phone" placeholder="PHONE NUMBER" >
+        </div>
+
+        <div class="mj">
+            <input type="text" id="message" placeholder="MESSAGE" >
+        </div>
+
+        <button id="submitBtn">SEND</button>
+
+      </div>
+
+      
+
+      <div class="two">
+
+          <div class="fk">
+
+            <ul>
+                 
+                <li>
+                   <i class="fa-solid fa-location-dot"></i>
+                   making this the first true
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    call: +01 1234567890</li>
+
+                <li><i class="fa-solid fa-envelope"></i>email:demo@gmail.com</li>
+
+            </ul>
+
+         </div>
+
+         <div class="inp">
+
+            <p>NewsLetter</p>
+           
+             <input type="text" placeholder="ENTER YOUR EMAIL">
+             
+             <button>subscrib</button>
+         
+
+         <div class="ic">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-square-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-instagram"></i>
+         </div>
+
+        </div>
+
+      </div>
+
+    </div>
+    <script>
+    document.getElementById("submitBtn").addEventListener("click", function () {
+        // Get input values
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        // Create object to store
+        const contactData = {
+            name,
+            email,
+            phone,
+            message,
+            submittedAt: new Date().toISOString()
+        };
+
+        // Save to localStorage
+        let existingData = JSON.parse(localStorage.getItem("contactFormData")) || [];
+        existingData.push(contactData);
+        localStorage.setItem("contactFormData", JSON.stringify(existingData));
+
+        // Optional: Alert or clear inputs
+        alert("Your message has been saved!");
+        document.getElementById("name").value = "";
+        document.getElementById("email").value = "";
+        document.getElementById("phone").value = "";
+        document.getElementById("message").value = "";
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,702 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body a{
+   text-decoration: none;
+   color: white;
+}
+nav{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 10px;
+}
+nav .left{
+    width: 20%;
+    height: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+nav .center{
+    width: 50%;
+    height: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav .center li{
+    display: inline;
+    cursor: pointer;
+    margin-right: 25px;
+    font-weight: 500;
+}
+nav .center li:hover{
+    color: palevioletred;
+}
+.center ul li a{
+    color: #1f1e1d;
+} 
+nav .center li a:hover{
+    color: palevioletred;
+}
+nav .right{
+    width: 20%;
+    height: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.right a{
+   color: black;
+}
+.two{
+    width: 100%;
+    height: 100vh;
+    /* border: 1px solid; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.two .rr{
+    width: 28%;
+    height: 70%;
+    /* border: 1px solid; */
+    
+}
+.rr h1{
+    font-size: 60px;
+}
+.rr p{
+    line-height: 25px;
+}
+.rr button{
+    background-color: rgb(247, 140, 158);
+    color: aliceblue;
+    padding: 14px 35px;
+    border-radius: 5px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
+.rr button:hover{
+    background-color: black;
+}
+.two .ll{
+    width: 50%;
+    height: 100%;
+    /* border: 1px solid; */
+    background-color: rgb(235, 145, 175);
+    border-radius: 50%;
+    display: flex   ;
+    align-items: center;
+    justify-content: center ;
+    margin-top: 35px;
+}
+
+.ice{
+    width: 100%;
+    height: 100vh;
+    /* border: 1px solid; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+
+
+}
+
+.ice .crem1{
+    width: 40%;
+    height: 100%;
+    /* border: 1px solid; */
+
+}
+.crem1 video{
+    border-radius: 10px;
+}
+.ice .crem2{
+    width: 40%;
+    height: 60%;
+    /* border: 1px solid; */
+    line-height: 25px;
+
+}
+.crem2 h1{
+    font-size: 45px;
+}
+
+.crem2 button{
+    color: aliceblue;
+    background-color:palevioletred;
+    padding: 15px 40px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 30px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.crem2 button:hover{
+    background-color: black;
+}
+
+.our{
+    width: 100%;
+    /* height: 70px; */
+    margin-top: 200px;
+    /* border: 1px solid; */
+    padding-left: 6%;
+}
+
+.strawberry{
+    width: 100%;
+    height: 180vh;
+    /* border: 1px solid; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    background-color: rgb(225, 225, 225);
+}
+
+
+.cup1{
+    width: 26%;
+    height: 45%;
+    /* border: 1px solid; */
+    background-color: rgb(240, 239, 239);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* box-shadow: 0px 0px 5px black; */
+
+}
+
+.strawberry .tap{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 10px;
+    cursor: pointer;
+}
+
+.strawberry .tap:hover{
+    background-color: rgb(251, 221, 168);
+}
+
+.cup1 .bot{
+    width: 100%;
+    height: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: white;
+    justify-content: space-around;
+}
+.bot p{
+    font-size: 25px;
+    font-weight: 800;
+    background-color: white;
+    
+    
+}
+.bot h3{
+     font-size: 25px;
+}
+.bot button{
+    color: palevioletred;
+    border: 1px solid;
+    padding: 15px 40px;
+    border-radius: 20px;
+    background-color: white;
+    cursor: pointer;
+}
+.bb button{
+    color: aliceblue;
+    background-color:palevioletred;
+    padding: 15px 40px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 30px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 45%;
+}
+.bb button:hover{
+    background-color: black;
+}
+
+.poo{
+    width: 90%;
+    /* height: 70vh; */
+    /* border: 1px solid; */
+    margin-left: 5%;
+    margin-top: 7%;
+    
+}
+.poo h1{
+    font-size: 45px;
+
+}
+.poo p{
+    font-size: 18px;
+    /* line-height: 20px; */
+}
+.poo .cen{
+    width: 100%;
+    /* height: 60%; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cen{
+    width: 100%;
+    flex-wrap: wrap;
+}
+.cen .tamil{
+    width: 31%;
+    /* height: 65%; */
+    border: 1px solid palevioletred; 
+    padding: 20px 30px; 
+    line-height: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    flex-basis: 300px;
+    
+}
+
+.tamil .hi{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    /* flex-basis: 450px; */
+}
+
+.tamil h3{
+    padding-left: 20px;
+}
+.poo button{
+    
+    color: aliceblue;
+    background-color:palevioletred;
+    padding: 15px 40px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 44%;
+    text-decoration: none;
+}
+.poo button:hover{
+    background-color: black;
+}
+
+.shob{
+    width: 100%;
+    /* height: 100vh; */
+    /* border: 1px solid; */
+    margin-top: 60px;
+    background-color:whitesmoke;
+}
+.shob h1{
+    font-size: 45px;
+    margin-left: 43%;
+}
+.shob .lov{
+    width: 64%;
+    height: 50%;
+    /* border: 1px solid; */
+    align-items: center;
+    justify-content: center;
+    line-height: 25px;
+    margin-left: 17%;
+    margin-top: 4%;
+    padding: 40px 30px;
+    background-color: white;
+    box-shadow: 20% 30% 20% black;
+}
+
+.shob .lov h3{
+    font-size: 25px;
+    margin-left: 43%;
+    margin-top: 20px;
+}
+
+.shob .lov img{
+    padding-left: 38%;
+    margin-top: 20px;
+}
+
+
+
+
+
+.block{
+    width: 100%;
+    height: 100vh;
+    background-color:#1f1e1d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.block .one{
+    width: 30%;
+    height: 65%;
+    /* border: 1px solid; */
+}
+
+.one h1{
+    font-size: 50px;
+    
+}
+
+.one .mj{
+    width: 100%;
+    color: rgb(243, 160, 6);
+}
+.mj input{
+    width: 100%;
+    padding: 15px 50px;
+    background-color: #1f1e1d;
+    margin: 10px 0px;
+    /* border: 0.001px solid whitesmoke; */
+    color: white;
+    font-weight: 800;
+    /* border: none; */
+    padding-left: 0px;
+    /* flex-direction: column; */
+
+
+}
+.mj button{
+    padding: 15px 40px;
+    /* border: none; */
+
+}
+
+.one button{
+    padding: 18px 60px;
+    color: aliceblue;
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: palevioletred;
+    cursor: pointer;
+}
+.one button:hover{
+    background-color: white;
+    color: black;
+}
+
+.block .two{
+    width: 50%;
+    height: 65%;
+    /* color: aliceblue; */
+    /* border: 1px solid; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.two .fk{
+    margin-bottom: 0%;
+    width: 100%;
+    height: 20%;
+    /* border: 1px solid; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    
+    
+    
+}
+
+.fk ul li{
+    /* color: aliceblue; */
+    list-style-type: none;
+    display: inline;
+    padding: 10px;
+    /* border: 1px solid; */
+
+}
+.fk ul li:hover{
+    cursor: pointer;
+    color: palevioletred;
+}
+.two .inp{
+    width: 100%;
+    /* height: 45%; */
+    /* border: 1px solid; */
+    /* padding-left: 0%; */
+    /* margin-left: 25%; */
+    /* margin-bottom: 10%; */
+    cursor: pointer;
+
+
+}
+
+.two p{
+    font-size: 20px;
+}
+
+.two .ic{
+    width: 40%;
+    /* height: 40px; */
+    /* border: 1px solid; */
+    margin-top: 15%;
+    margin-left: 170px;
+    
+}
+.two .ic i{
+    font-size: 35px;
+    padding-left: 5%;
+    
+}
+.two .ic i:hover{
+    color: palevioletred;
+    cursor: pointer;
+
+}
+.two input{
+    padding: 18PX 73PX;
+    background-color: aliceblue;
+    color: black;
+    border: none;
+    margin-top: 5%;
+}
+
+.two button{
+    padding: 16.5px 50px;
+    background-color: palevioletred;
+    color: aliceblue;
+    border: none;
+    font-size: 17px;
+}
+
+
+@media (max-width: 768px) {
+ 
+  nav {
+    flex-direction: column;
+    height: auto;
+  }
+
+  nav .left{
+     width: 100%;
+    justify-content: center;
+    margin: 5px 0;
+  }
+  nav .center{
+     width: 100%;
+    justify-content: center;
+    margin: 5px 0;
+  }
+  nav .right {
+    width: 100%;
+    justify-content: center;
+    margin: 5px 0;
+  }
+
+  nav .center ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 10px;
+  }
+
+  nav .center li {
+    margin: 10px;
+  }
+
+  .two {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .two .rr{
+    width: 90%;
+    height: auto;
+    margin-bottom: 20px;
+  } .two .ll {
+    width: 90%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  .ice {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .ice .crem1{
+    width: 90%;
+    margin-bottom: 20px;
+  }
+  .ice .crem2 {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .strawberry {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .cup1 {
+    width: 80%;
+    margin: 20px 0;
+  }
+
+  .poo button{
+     margin-left: 9%;
+    /* width: 100%; */
+  }
+
+  /* Responsive: Tablets */
+  @media (max-width: 768px) {
+    .lov {
+      width: 90%;
+      padding: 30px 20px;
+    }
+
+    .shob h1 {
+      font-size: 35px;
+    }
+
+    .lov p {
+      font-size: 16px;
+    }
+
+    .lov h3 {
+      font-size: 22px;
+    }
+
+    .lov img {
+      width: 70px;
+      height: 70px;
+    }
+  }
+
+  /* Responsive: Mobile */
+  @media (max-width: 480px) {
+    .lov {
+      width: 100%;
+      padding: 25px 15px;
+    }
+
+    .shob h1 {
+      margin-left: 20%;
+      font-size: 28px;
+    }
+
+    .lov p {
+      font-size: 15px;
+    }
+
+    .lov h3 {
+      font-size: 20px;
+      display: none;
+    }
+
+    .lov img {
+      width: 60px;
+      height: 60px;
+      display: none;
+    }
+    .bb button{
+        margin-left: 10%;
+    }
+    .fk .inp{
+        margin-left: 15%;
+    }
+  }
+
+  .block {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    margin-top: 19%;
+  }
+
+  .block .one{
+     width: 90%;
+    /* height: auto; */
+    margin: 20px 0;
+  }
+  .block .two {
+    width: 90%;
+    /* height: auto; */
+    margin: 20px 0;
+  }
+  .two .inp input{
+    padding: 7% 10%;
+    margin-top: 15% ;
+  }
+  .inp button{
+    padding: 7% 10%;
+    /* margin-top: 4%; */
+    margin-left: 10%;
+  } 
+  .two{
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .fk{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20%;
+
+  }
+  .fk ul li{
+    width: 100%;
+    display: flex;
+  }
+
+  .fk .inp{
+    width: 100%;
+    /* margin-left: 2%; */
+  }
+  .inp button{
+    margin-top: 5%;
+    /* padding-left: 20%; */
+    letter-spacing: 4px;
+    border-radius: 20px;
+  
+  }
+  .inp button:hover{
+    background-color: aliceblue;
+    color: #1f1e1d;
+  }
+  .inp .ic{
+    display: inline;
+    display: none;
+  }
+
+
+}

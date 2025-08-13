@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="log.css">
+</head>
+<body>
+    
+
+     <div class="contect">
+            
+                <div class="box">
+
+                    
+<h2 style="text-align: center;">USER REGISTRATION</h2>
+
+            <form id="myform">
+
+                <div class="none">
+                <label for="name"><h5>Name</h5></label>
+                <input type="text" id="Name" placeholder="Enter your name">
+                </div>
+                <br><br>
+
+                <div class="ntwo">
+                <label for="email"><h5>Email</h5></label>
+                <input type="email" id="Email" placeholder="Enter your email">
+                </div>
+                <br><br>
+
+                <div class="nthree">
+                <label for="password"><h5>Password</h5> </label>
+                <input type="password" id="password" placeholder="Enter password">
+                </div>
+                <br><br>
+
+                <div class="nfour">
+                <label for="password"><h5>curent Password </h5></label>
+                <input type="password" id="curent password" placeholder="Enter password">
+                </div>
+                <br><br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+                </div>
+
+            </div> 
+
+                         <script>
+    document.getElementById("myform").addEventListener("submit", function(event) {
+        event.preventDefault(); // Prevent actual form submission
+
+        // Get form values
+        let name = document.getElementById("Name").value.trim();
+        let email = document.getElementById("Email").value.trim();
+        let password = document.getElementById("password").value.trim();
+        let currentPassword = document.getElementById("curent password").value.trim(); // your ID uses a space
+
+        // Basic validation
+        if (!name || !email || !password || !currentPassword) {
+            alert("welcome Rahul!.");
+            return;
+        }
+
+        // Email format check using regex
+        let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+        if (!email.match(emailPattern)) {
+            alert("Please enter a valid email address.");
+            return;
+        }
+
+        // Check if password and current password are the same
+        if (password === currentPassword) {
+            alert("New password should not be the same as current password.");
+            return;
+        }
+
+        // If all validations pass
+        alert("Form submitted successfully!");
+        // Optionally: reset the form
+        // document.getElementById("myform").reset();
+    });
+</script>
+
+
+</body>
+</html>
